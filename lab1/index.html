@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Faculty Module</title>
+     <link rel="stylesheet" href="style.css">
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+</head>
+<body>
+    <div class="container">
+      <form method="post" action="reg.php" name="faculty" enctype="multipart/form-data">
+            <div class="form-title">Faculty Module</div>
+            <div class="input-name">
+            <i class="fa fa-user"></i>
+            <input type="text" placeholder="First Name" class="name" name ="first">
+            <span>
+                <i class="fa fa-user"></i>
+                <input type="text" placeholder="Last Name" class="name" name ="last">
+            </span>
+        </div>
+        <div class="input-email">
+            <i class="fa fa-envelope email"></i>
+            <input type="email" placeholder="Email" class="text-name" name="email">
+        </div>
+        <div class="input-mobile">
+            <i class="fa fa-phone mobile"></i>
+            <input type="text" placeholder="Mobile Number" class="text-name" name="mobile">
+        </div>
+        <div class="input-address">
+            <i class="fa fa-address-card address"></i>
+            <input type="text" placeholder="Address" class="text-name" name="address">
+        </div>
+        <div class="input-department">
+            <i class="fa fa-building department"></i>
+            <input type="radio" name="r2" value="CSIT" id="CSIT">
+            <label for="CSIT">CSIT</label>
+            <input type="radio" name="r2" value="MANAGEMENT" id="MANAGEMENT">
+            <label for="MANAGEMENT">MANAGEMENT</label>
+            <input type="radio" name="r2" value="EDUCATION" id="EDUCATION">
+            <label for="EDUCATION">EDUCATION</label>
+        </div>
+        <div class="input">
+            <label>Gender    </label>
+          
+             <input type="radio" name="r1" value="Male" id="male">
+            <label for="male">Male</label>
+            <input type="radio" name="r1" value="Female" id="female">
+            <label for="female">Female</label>
+        </div>
+        <div class="input-photo">
+            <i class="fa fa-photo photo"></i>
+            <input type="file" class="text-name" name="photo">
+        </div>
+        <div class="active-status">
+           <label>Active</label>
+           <input type="radio" name="r3" value="Yes" id="yes">
+            <label for="yes">Yes</label>
+             <input type="radio" name="r3" value="No" id="no">
+            <label for="no">No</label>
+        </div>
+        <div class="input">
+            <input type="submit" value="Register" class="btn">
+        </div>
+        </form>
+    </div>
+</body>
+</html>
